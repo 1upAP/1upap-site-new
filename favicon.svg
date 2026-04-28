@@ -1,0 +1,9 @@
+<svg width="32" height="32" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4 4 L116 4 L116 85 L60 116 L4 85 Z" fill="none" stroke="#FFB300" stroke-width="4"/>
+  <path d="M10 10 L110 10 L110 82 L60 110 L10 82 Z" fill="#1A0A2E"/>
+  <g transform="translate(60, 28)">
+    <line x1="0" y1="8" x2="0" y2="-8" stroke="#FFB300" stroke-width="3.5" stroke-linecap="round"/>
+    <polyline points="-6,0 0,-10 6,0" fill="none" stroke="#FFB300" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="60" y="62" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="700" font-size="42" fill="white" letter-spacing="3">1UP</text>
+</svg>
